@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Restaurant Page</title>
+	<style>
+		body {
+			background-image: url('file:///C:/Users/Bhargavi%20Panuganti/Downloads/rajarajupalace.jpg');
+			background-size: cover;
+			background-position: center;
+			background-attachment: fixed;
+			font-family: Arial, sans-serif;
+			margin: 0;
+			padding: 0;
+			color: #fff; /* Set font color to white */
+		}
+		
+		.header {
+			background-color: rgba(0, 0, 0, 0.5); /* Darken the background to improve text readability */
+			padding: 20px;
+			text-align: center;
+			position: relative;
+			z-index: 1;
+		}
+		
+		.button-bar {
+			background-color: #333;
+			padding: 10px;
+			text-align: center;
+			position: relative;
+			z-index: 1;
+		}
+		
+		.button {
+			background-color: #4CAF50;
+			color: #fff;
+			padding: 10px 20px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+		
+		.menu {
+			padding: 20px;
+			background-color: rgba(0, 0, 0, 0.5); /* Darken the background to improve text readability */
+			position: relative;
+			z-index: 1;
+		}
+		
+		.menu-item {
+			margin-bottom: 20px;
+		}
+		
+		.menu-item img {
+			width: 100px;
+			height: 100px;
+			margin-right: 20px;
+		}
+	</style>
+</head>
+<body>
+	<div class="header">
+		<h1>Welcome to Family Daba</h1>
+		<p>Check out our menu and order now!</p>
+		<!-- Paste your restaurant link here -->
+		<a href="#" style="color: #fff;">Order Now</a>
+	</div>
+	<div class="button-bar">
+		<button class="button" onclick="showMenu()">View Menu</button>
+	</div>
+	<div class="menu" id="menu" style="display: none;">
+		<!-- Menu items will be displayed here -->
+		<div class="Biriyani">
+			<img src="file:///C:/Users/Bhargavi%20Panuganti/Downloads/Biriyani.jpg" alt="Food 1">
+			<p>Food 1: "Biriyani"</p>
+			<p>Price: 270</p>
+		</div>
+		<div class="Ragi mudha">
+			<img src="file:///C:/Users/Bhargavi%20Panuganti/Downloads/Ragimudha.jpg" alt="Food 2">
+			<p>Food 2: "Ragi Mudha"</p>
+			<p>Price: 190</p>
+		</div>
+		<!-- Add more menu items here -->
+	</div>
+	<script>
+		function showMenu() {
+			document.getElementById("menu").style.display = "block";
+		}
+	</script>
+</body>
+</html>
